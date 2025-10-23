@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "fighting-1",
+      "description": "A fierce martial arts fighter in a dynamic pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1706092647576-8c4ce0229954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaWdodGluZyUyMGdhbWV8ZW58MHx8fHwxNzYxMjA4OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fighting game"
+    },
+    {
+      "id": "fighting-2",
+      "description": "Two futuristic warriors clashing with energy swords.",
+      "imageUrl": "https://images.unsplash.com/photo-1711536889180-47f0a5aa50e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzY2ktZmklMjBmaWdodHxlbnwwfHx8fDE3NjEyNDY0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi fight"
+    },
+    {
+      "id": "fighting-3",
+      "description": "A street fight scene in a neon-lit city.",
+      "imageUrl": "https://images.unsplash.com/photo-1552551294-3478e465d279?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHJlZXQlMjBmaWdodHxlbnwwfHx8fDE3NjEyNDY0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street fight"
+    },
+    {
+      "id": "racing-1",
+      "description": "A sleek sports car racing on a track at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1541443724873-8ba49db7a737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyYWNpbmclMjBjYXJ8ZW58MHx8fHwxNzYxMjA1MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "racing car"
+    },
+    {
+      "id": "racing-2",
+      "description": "Futuristic hovercrafts racing through a canyon.",
+      "imageUrl": "https://images.unsplash.com/photo-1533917588497-c0687c7b3601?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwcmFjZXxlbnwwfHx8fDE3NjEyNDY0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic race"
+    },
+    {
+      "id": "racing-3",
+      "description": "A rally car drifting on a dirt road.",
+      "imageUrl": "https://images.unsplash.com/photo-1530538604540-de0436821dc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmFsbHklMjBjYXJ8ZW58MHx8fHwxNzYxMjQ0NzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rally car"
+    },
+    {
+      "id": "shooting-1",
+      "description": "A first-person view of a soldier in a modern warfare setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1639931875444-cd9fe48fb4b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaXJzdC1wZXJzb24lMjBzaG9vdGVyfGVufDB8fHx8MTc2MTE4Njg3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "first-person shooter"
+    },
+    {
+      "id": "shooting-2",
+      "description": "A sniper overlooking a futuristic cityscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1690034306107-df951ec2def0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2ktZmklMjBzbmlwZXJ8ZW58MHx8fHwxNzYxMjQ2NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi sniper"
+    },
+    {
+      "id": "shooting-3",
+      "description": "A chaotic shootout scene in a western town.",
+      "imageUrl": "https://images.unsplash.com/photo-1636400555457-29a9d5823f24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZXN0ZXJuJTIwc2hvb3RvdXR8ZW58MHx8fHwxNzYxMjQ2NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "western shootout"
+    },
+    {
+      "id": "mission-1",
+      "description": "A secret agent infiltrating an enemy base.",
+      "imageUrl": "https://images.unsplash.com/photo-1719998285773-5eb4f1197fae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGVhbHRoJTIwbWlzc2lvbnxlbnwwfHx8fDE3NjEyNDY0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stealth mission"
+    },
+    {
+      "id": "mission-2",
+      "description": "An adventurer exploring ancient ruins.",
+      "imageUrl": "https://images.unsplash.com/photo-1598935279558-47a285c73357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZHZlbnR1cmUlMjBleHBsb3JhdGlvbnxlbnwwfHx8fDE3NjEyNDY0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adventure exploration"
+    },
+    {
+      "id": "mission-3",
+      "description": "A team of astronauts on a mission on a foreign planet.",
+      "imageUrl": "https://images.unsplash.com/photo-1737502483541-92e91801cfaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGFjZSUyMG1pc3Npb258ZW58MHx8fHwxNzYxMjQ2NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space mission"
+    }
+  ]
 }
