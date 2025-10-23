@@ -84,6 +84,14 @@ export const games: Game[] = [
     imageId: 'fighting-3',
   },
   {
+    id: 'mk-11',
+    title: 'Mortal Kombat 11',
+    genre: 'Fighting',
+    description: 'The latest installment in the iconic franchise. Deeper and more personalized than ever before.',
+    price: 49.99,
+    imageId: 'fighting-4',
+  },
+  {
     id: 'velocity-x',
     title: 'Velocity X',
     genre: 'Racing',
@@ -106,6 +114,14 @@ export const games: Game[] = [
     description: 'Off-road rally racing at its most extreme. Master the drift to win.',
     price: 19.99,
     imageId: 'racing-3',
+  },
+  {
+    id: 'grid-legends',
+    title: 'Grid Legends',
+    genre: 'Racing',
+    description: 'A high-stakes driving experience that combines thrilling motorsport action, incredible race variety and an immersive narrative.',
+    price: 39.99,
+    imageId: 'racing-4',
   },
   {
     id: 'warfront-ops',
@@ -132,6 +148,14 @@ export const games: Game[] = [
     imageId: 'shooting-3',
   },
   {
+    id: 'cod-mw',
+    title: 'Call of Duty: Modern Warfare',
+    genre: 'Shooting',
+    description: 'Experience a visceral Campaign or assemble your team in the ultimate online playground with a mix of Multiplayer maps and modes.',
+    price: 69.99,
+    imageId: 'shooting-4',
+  },
+  {
     id: 'agent-zero',
     title: 'Agent Zero',
     genre: 'Mission',
@@ -154,5 +178,13 @@ export const games: Game[] = [
     description: 'Lead your crew on a perilous journey across the stars to find a new home for humanity.',
     price: 49.99,
     imageId: 'mission-3',
+  },
+  {
+    id: 'elden-ring',
+    title: 'Elden Ring',
+    genre: 'Mission',
+    description: 'A vast world where open fields with a variety of situations and huge dungeons with complex and three-dimensional designs are seamlessly connected.',
+    price: 59.99,
+    imageId: 'mission-4',
   },
 ];
