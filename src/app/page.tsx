@@ -10,11 +10,13 @@ import Recommendations from '@/components/recommendations';
 import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
 import Downloads from '@/components/downloads';
 import { useDownloads } from '@/hooks/use-downloads';
+import { GameCard } from '@/components/game-card';
 
 export default function Home() {
   const [activeCategory, setActiveCategory] = React.useState('All');
   const [searchTerm, setSearchTerm] = React.useState('');
-  const { downloadedGames, addDownload, removeDownload } = useDownloads();
+  const { downloadedGames, addDownload } = useDownloads();
+  const downloadedGameIds = React.useMemo(() => downloadedGames.map(g => g.gameId), [downloadedGames]);
 
   const fullGameData: Game[] = games.map((game) => {
     const imageData = PlaceHolderImages.find((img) => img.id === game.imageId);
@@ -30,8 +32,25 @@ export default function Home() {
   );
 
   const downloadedGameDetails = downloadedGames
-    .map(gameId => fullGameData.find(game => game.id === gameId))
-    .filter((game): game is Game => !!game);
+    .map(downloadInfo => {
+      const game = fullGameData.find(game => game.id === downloadInfo.gameId);
+      if (!game) return null;
+      return {
+        ...game,
+        downloadedAt: downloadInfo.downloadedAt,
+      };
+    })
+    .filter((game): game is Game & { downloadedAt: number } => !!game);
+
+
+  const renderGameCard = (game: Game) => (
+    <GameCard
+      key={game.id}
+      game={game}
+      onDownload={addDownload}
+      isDownloading={downloadedGameIds.includes(game.id)}
+    />
+  );
 
   return (
     <SidebarProvider>
@@ -51,14 +70,14 @@ export default function Home() {
             </p>
           </div>
           {activeCategory === 'For You' && !searchTerm ? (
-            <Recommendations allGames={searchedGames} addDownload={addDownload} />
+            <Recommendations allGames={searchedGames} addDownload={addDownload} downloadedGameIds={downloadedGameIds} />
           ) : activeCategory === 'Downloads' && !searchTerm ? (
             <Downloads downloadedGames={downloadedGameDetails} />
           ) : (
             <GameGrid 
               games={searchedGames} 
               category={searchTerm ? 'All' : activeCategory} 
-              addDownload={addDownload}
+              renderGameCard={renderGameCard}
             />
           )}
         </main>

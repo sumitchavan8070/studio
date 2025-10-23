@@ -2,11 +2,17 @@
 
 import * as React from 'react';
 
-const DOWNLOADS_STORAGE_KEY = 'progamer_hub_downloads';
+const DOWNLOADS_STORAGE_KEY = 'progamer_hub_downloads_v2';
+
+export type DownloadedGameInfo = {
+  gameId: string;
+  downloadedAt: number; // UTC timestamp
+};
 
 export function useDownloads() {
-  const [downloadedGames, setDownloadedGames] = React.useState<string[]>(() => {
+  const [downloadedGames, setDownloadedGames] = React.useState<DownloadedGameInfo[]>(() => {
     try {
+      if (typeof window === 'undefined') return [];
       const storedDownloads = window.localStorage.getItem(DOWNLOADS_STORAGE_KEY);
       return storedDownloads ? JSON.parse(storedDownloads) : [];
     } catch (error) {
@@ -17,7 +23,12 @@ export function useDownloads() {
 
   const addDownload = (gameId: string) => {
     setDownloadedGames((prevDownloads) => {
-      const newDownloads = [...new Set([...prevDownloads, gameId])];
+      // Avoid adding duplicates
+      if (prevDownloads.some(g => g.gameId === gameId)) {
+        return prevDownloads;
+      }
+      const newDownload: DownloadedGameInfo = { gameId, downloadedAt: Date.now() };
+      const newDownloads = [newDownload, ...prevDownloads];
       try {
         window.localStorage.setItem(DOWNLOADS_STORAGE_KEY, JSON.stringify(newDownloads));
       } catch (error) {
@@ -29,7 +40,7 @@ export function useDownloads() {
 
   const removeDownload = (gameId: string) => {
     setDownloadedGames((prevDownloads) => {
-      const newDownloads = prevDownloads.filter((id) => id !== gameId);
+      const newDownloads = prevDownloads.filter((g) => g.gameId !== gameId);
       try {
         window.localStorage.setItem(DOWNLOADS_STORAGE_KEY, JSON.stringify(newDownloads));
       } catch (error) {

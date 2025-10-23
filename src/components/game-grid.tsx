@@ -2,16 +2,14 @@
 
 import * as React from 'react';
 import { Game } from '@/lib/games';
-import { GameCard } from './game-card';
-import { AnimatePresence, motion } from 'framer-motion';
 
 type GameGridProps = {
   games: Game[];
   category: string;
-  addDownload?: (gameId: string) => void;
+  renderGameCard: (game: Game) => React.ReactNode;
 };
 
-export default function GameGrid({ games, category, addDownload }: GameGridProps) {
+export default function GameGrid({ games, category, renderGameCard }: GameGridProps) {
   const filteredGames =
     category === 'All'
       ? games
@@ -19,9 +17,7 @@ export default function GameGrid({ games, category, addDownload }: GameGridProps
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-        {filteredGames.map((game) => (
-          <GameCard key={game.id} game={game} onDownload={addDownload} />
-        ))}
+        {filteredGames.map((game) => renderGameCard(game))}
     </div>
   );
 }

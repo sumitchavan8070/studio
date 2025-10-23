@@ -14,27 +14,47 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Icons } from './icons';
 import { PriceComparisonModal } from './price-comparison-modal';
-import { useToast } from '@/hooks/use-toast';
+import { Progress } from './ui/progress';
 
 type GameCardProps = {
   game: Game;
   onDownload?: (gameId: string) => void;
+  isDownloading?: boolean;
 };
 
-export function GameCard({ game, onDownload }: GameCardProps) {
+export function GameCard({ game, onDownload, isDownloading }: GameCardProps) {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
-  const { toast } = useToast();
+  const [downloadProgress, setDownloadProgress] = React.useState(0);
+  const [isSimulatingDownload, setIsSimulatingDownload] = React.useState(false);
 
   const handleFreeDownload = () => {
-    toast({
-      title: 'Starting Download...',
-      description: `A download link for "${game.title}" would be provided here.`,
-    });
+    if (isDownloading || isSimulatingDownload) return;
+
+    setIsSimulatingDownload(true);
     if (onDownload) {
       onDownload(game.id);
     }
   };
-  
+
+  React.useEffect(() => {
+    if (isSimulatingDownload) {
+      setDownloadProgress(0);
+      const interval = setInterval(() => {
+        setDownloadProgress((prev) => {
+          if (prev >= 100) {
+            clearInterval(interval);
+            setIsSimulatingDownload(false);
+            return 100;
+          }
+          return prev + 10;
+        });
+      }, 200);
+      return () => clearInterval(interval);
+    }
+  }, [isSimulatingDownload]);
+
+  const showDownloadProgress = isSimulatingDownload || (isDownloading && downloadProgress > 0);
+
   return (
     <>
       <Card className="flex flex-col h-full overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300 group">
@@ -61,10 +81,33 @@ export function GameCard({ game, onDownload }: GameCardProps) {
         </CardContent>
         <CardFooter className="p-4 pt-0">
           {game.price === 0 ? (
-            <Button className="w-full" onClick={handleFreeDownload}>
-              <Icons.Download className="mr-2 h-4 w-4" />
-              Free Download
-            </Button>
+             <div className="w-full space-y-2">
+              <Button 
+                className="w-full" 
+                onClick={handleFreeDownload}
+                disabled={isSimulatingDownload || isDownloading}
+              >
+                {isDownloading && !isSimulatingDownload ? (
+                  <>
+                    <Icons.Check className="mr-2 h-4 w-4" />
+                    Downloaded
+                  </>
+                ) : isSimulatingDownload ? (
+                   <>
+                    <Icons.Loader className="mr-2 h-4 w-4 animate-spin" />
+                    Downloading...
+                  </>
+                ) : (
+                  <>
+                    <Icons.Download className="mr-2 h-4 w-4" />
+                    Free Download
+                  </>
+                )}
+              </Button>
+              {showDownloadProgress && (
+                <Progress value={downloadProgress} className="h-2 transition-all" />
+              )}
+            </div>
           ) : (
             <Button
               variant="outline"
