@@ -18,9 +18,10 @@ import { useToast } from '@/hooks/use-toast';
 
 type GameCardProps = {
   game: Game;
+  onDownload?: (gameId: string) => void;
 };
 
-export function GameCard({ game }: GameCardProps) {
+export function GameCard({ game, onDownload }: GameCardProps) {
   const [isModalOpen, setIsModalOpen] = React.useState(false);
   const { toast } = useToast();
 
@@ -29,6 +30,9 @@ export function GameCard({ game }: GameCardProps) {
       title: 'Starting Download...',
       description: `A download link for "${game.title}" would be provided here.`,
     });
+    if (onDownload) {
+      onDownload(game.id);
+    }
   };
   
   return (

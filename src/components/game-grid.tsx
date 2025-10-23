@@ -8,9 +8,10 @@ import { AnimatePresence, motion } from 'framer-motion';
 type GameGridProps = {
   games: Game[];
   category: string;
+  addDownload?: (gameId: string) => void;
 };
 
-export default function GameGrid({ games, category }: GameGridProps) {
+export default function GameGrid({ games, category, addDownload }: GameGridProps) {
   const filteredGames =
     category === 'All'
       ? games
@@ -19,7 +20,7 @@ export default function GameGrid({ games, category }: GameGridProps) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
         {filteredGames.map((game) => (
-          <GameCard key={game.id} game={game} />
+          <GameCard key={game.id} game={game} onDownload={addDownload} />
         ))}
     </div>
   );

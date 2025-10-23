@@ -8,10 +8,13 @@ import Header from '@/components/layout/header';
 import GameGrid from '@/components/game-grid';
 import Recommendations from '@/components/recommendations';
 import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
+import Downloads from '@/components/downloads';
+import { useDownloads } from '@/hooks/use-downloads';
 
 export default function Home() {
   const [activeCategory, setActiveCategory] = React.useState('All');
   const [searchTerm, setSearchTerm] = React.useState('');
+  const { downloadedGames, addDownload, removeDownload } = useDownloads();
 
   const fullGameData: Game[] = games.map((game) => {
     const imageData = PlaceHolderImages.find((img) => img.id === game.imageId);
@@ -25,6 +28,10 @@ export default function Home() {
   const searchedGames = fullGameData.filter((game) =>
     game.title.toLowerCase().includes(searchTerm.toLowerCase())
   );
+
+  const downloadedGameDetails = downloadedGames
+    .map(gameId => fullGameData.find(game => game.id === gameId))
+    .filter((game): game is Game => !!game);
 
   return (
     <SidebarProvider>
@@ -44,9 +51,15 @@ export default function Home() {
             </p>
           </div>
           {activeCategory === 'For You' && !searchTerm ? (
-            <Recommendations allGames={searchedGames} />
+            <Recommendations allGames={searchedGames} addDownload={addDownload} />
+          ) : activeCategory === 'Downloads' && !searchTerm ? (
+            <Downloads downloadedGames={downloadedGameDetails} />
           ) : (
-            <GameGrid games={searchedGames} category={searchTerm ? 'All' : activeCategory} />
+            <GameGrid 
+              games={searchedGames} 
+              category={searchTerm ? 'All' : activeCategory} 
+              addDownload={addDownload}
+            />
           )}
         </main>
       </SidebarInset>

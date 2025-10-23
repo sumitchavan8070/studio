@@ -10,6 +10,7 @@ import { Skeleton } from './ui/skeleton';
 
 type RecommendationsProps = {
   allGames: Game[];
+  addDownload: (gameId: string) => void;
 };
 
 function RecommendationSkeleton() {
@@ -28,7 +29,7 @@ function RecommendationSkeleton() {
   );
 }
 
-export default function Recommendations({ allGames }: RecommendationsProps) {
+export default function Recommendations({ allGames, addDownload }: RecommendationsProps) {
   const [recommendedGames, setRecommendedGames] = React.useState<Game[]>([]);
   const [isLoading, setIsLoading] = React.useState(true);
   const [error, setError] = React.useState<string | null>(null);
@@ -96,7 +97,7 @@ export default function Recommendations({ allGames }: RecommendationsProps) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 animate-in fade-in-50">
       {recommendedGames.map((game) => (
-        <GameCard key={game.id} game={game} />
+        <GameCard key={game.id} game={game} onDownload={addDownload} />
       ))}
     </div>
   );

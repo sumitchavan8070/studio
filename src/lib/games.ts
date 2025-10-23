@@ -34,6 +34,12 @@ export const gameCategories: GameCategory[] = [
     icon: Icons.Sparkles,
   },
   {
+    id: 'Downloads',
+    name: 'Downloads',
+    description: 'Games you have downloaded.',
+    icon: Icons.Download,
+  },
+  {
     id: 'Fighting',
     name: 'Fighting',
     description: 'Engage in epic hand-to-hand combat.',
