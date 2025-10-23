@@ -11,6 +11,13 @@ import {
   X,
   Copy,
   Check,
+  Dices,
+  BrainCircuit,
+  Trophy,
+  Puzzle,
+  Compass,
+  Ghost,
+  Warehouse
 } from 'lucide-react';
 
 export const Icons = {
@@ -26,4 +33,11 @@ export const Icons = {
   X: X,
   Copy: Copy,
   Check: Check,
+  RPG: Dices,
+  Strategy: BrainCircuit,
+  Simulation: Warehouse,
+  Sports: Trophy,
+  Puzzle: Puzzle,
+  Adventure: Compass,
+  Horror: Ghost,
 };

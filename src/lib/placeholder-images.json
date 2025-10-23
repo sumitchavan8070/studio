@@ -95,6 +95,174 @@
       "description": "A knight on a horse in a vast, dark world.",
       "imageUrl": "https://images.unsplash.com/photo-1654592200845-f5d22b8da331?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwa25pZ2h0fGVufDB8fHx8MTc2MTIzNjc4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fantasy knight"
+    },
+    {
+      "id": "rpg-1",
+      "description": "A hero with a sword overlooking a fantasy landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1735720518793-804614ff5c48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwUlBHfGVufDB8fHx8MTc2MTIwODk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy RPG"
+    },
+    {
+      "id": "rpg-2",
+      "description": "A character in a futuristic city with neon lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1558214000-63bb8c928be5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjeWJlcnB1bmslMjBSUEd8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk RPG"
+    },
+    {
+      "id": "rpg-3",
+      "description": "A charming farm with pixel art style.",
+      "imageUrl": "https://images.unsplash.com/photo-1731361183753-92449577ad30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYXJtaW5nJTIwUlBHfGVufDB8fHx8MTc2MTI0NzQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farming RPG"
+    },
+    {
+      "id": "rpg-4",
+      "description": "A monster hunter in a dark and gritty world.",
+      "imageUrl": "https://images.unsplash.com/photo-1514539079130-25950c84af65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwZmFudGFzeXxlbnwwfHx8fDE3NjEyMDcxMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark fantasy"
+    },
+    {
+      "id": "strategy-1",
+      "description": "A world map with different civilizations.",
+      "imageUrl": "https://images.unsplash.com/photo-1615806647582-53fea422c9b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHJhdGVneSUyMG1hcHxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strategy map"
+    },
+    {
+      "id": "strategy-2",
+      "description": "A fleet of spaceships in a nebula.",
+      "imageUrl": "https://images.unsplash.com/photo-1758873268786-52af523052f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BhY2UlMjBzdHJhdGVneXxlbnwwfHx8fDE3NjEyNDc0OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space strategy"
+    },
+    {
+      "id": "strategy-3",
+      "description": "Soldiers in tactical gear fighting aliens.",
+      "imageUrl": "https://images.unsplash.com/photo-1628434752740-bbce2ec96935?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGFjdGljYWwlMjBzdHJhdGVneXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tactical strategy"
+    },
+    {
+      "id": "strategy-4",
+      "description": "Knights and castles in a historical battle.",
+      "imageUrl": "https://images.unsplash.com/photo-1760427144169-4db1e77c96cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoaXN0b3JpY2FsJTIwc3RyYXRlZ3l8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historical strategy"
+    },
+    {
+      "id": "simulation-1",
+      "description": "A sprawling city at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1703664469482-f2dad87c1704?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMHNpbXVsYXRpb258ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city simulation"
+    },
+    {
+      "id": "simulation-2",
+      "description": "A rocket launching into space.",
+      "imageUrl": "https://images.unsplash.com/photo-1672217617440-1dd3e9417ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcGFjZSUyMHNpbXVsYXRpb258ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space simulation"
+    },
+    {
+      "id": "simulation-3",
+      "description": "The cockpit of an airplane.",
+      "imageUrl": "https://images.unsplash.com/photo-1735081069657-91b4ef76445a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmxpZ2h0JTIwc2ltdWxhdGlvbnxlbnwwfHx8fDE3NjEyNDc0OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flight simulation"
+    },
+    {
+      "id": "simulation-4",
+      "description": "A group of characters in a modern house.",
+      "imageUrl": "https://images.unsplash.com/photo-1608447714925-599deeb5a682?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWZlJTIwc2ltdWxhdGlvbnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "life simulation"
+    },
+    {
+      "id": "sports-1",
+      "description": "A soccer player kicking a ball in a stadium.",
+      "imageUrl": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb2NjZXIlMjBnYW1lfGVufDB8fHx8MTc2MTEzOTc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soccer game"
+    },
+    {
+      "id": "sports-2",
+      "description": "A basketball player dunking.",
+      "imageUrl": "https://images.unsplash.com/photo-1527527753602-fb58e749276a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYXNrZXRiYWxsJTIwZ2FtZXxlbnwwfHx8fDE3NjExMzIyNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball game"
+    },
+    {
+      "id": "sports-3",
+      "description": "A car with a rocket booster hitting a giant soccer ball.",
+      "imageUrl": "https://images.unsplash.com/photo-1480180487167-9c2642c525d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBzb2NjZXJ8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car soccer"
+    },
+    {
+      "id": "sports-4",
+      "description": "A skateboarder doing a trick in a skate park.",
+      "imageUrl": "https://images.unsplash.com/photo-1723665935499-48ed88b1ddea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxza2F0ZWJvYXJkaW5nJTIwZ2FtZXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skateboarding game"
+    },
+    {
+      "id": "puzzle-1",
+      "description": "A robot holding a portal gun.",
+      "imageUrl": "https://images.unsplash.com/photo-1543068363-f95c32e32a0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0YWwlMjBwdXp6bGV8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portal puzzle"
+    },
+    {
+      "id": "puzzle-2",
+      "description": "A mysterious island with glowing lines.",
+      "imageUrl": "https://images.unsplash.com/photo-1693393075815-bf4f5895e40f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpc2xhbmQlMjBwdXp6bGV8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "island puzzle"
+    },
+    {
+      "id": "puzzle-3",
+      "description": "Abstract, colorful blocks falling.",
+      "imageUrl": "https://images.unsplash.com/photo-1644310134364-7e04ca814b99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibG9jayUyMHB1enpsZXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "block puzzle"
+    },
+    {
+      "id": "puzzle-4",
+      "description": "A shadowy figure in a dark, industrial environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1589340786333-5399b1446fe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGFyayUyMHB1enpsZXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark puzzle"
+    },
+    {
+      "id": "adventure-1",
+      "description": "An underwater scene with strange creatures.",
+      "imageUrl": "https://images.unsplash.com/photo-1628371217613-714161455f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx1bmRlcndhdGVyJTIwYWR2ZW50dXJlfGVufDB8fHx8MTc2MTI0NzQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "underwater adventure"
+    },
+    {
+      "id": "adventure-2",
+      "description": "An astronaut looking at a sun exploding.",
+      "imageUrl": "https://images.unsplash.com/photo-1676944229904-1eb603a64056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGFjZSUyMGFkdmVudHVyZXxlbnwwfHx8fDE3NjEyMDM2MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space adventure"
+    },
+    {
+      "id": "adventure-3",
+      "description": "A warrior fighting a dragon in a snowy landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1707042711207-2b38f5d93974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwYWR2ZW50dXJlfGVufDB8fHx8MTc2MTIxMTMwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy adventure"
+    },
+    {
+      "id": "adventure-4",
+      "description": "A character paragliding over a vast landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1641188349362-e9b1195ade7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvcGVuJTIwd29ybGR8ZW58MHx8fHwxNzYxMjI2NzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open world"
+    },
+    {
+      "id": "horror-1",
+      "description": "A dark and creepy hallway in a dilapidated house.",
+      "imageUrl": "https://images.unsplash.com/photo-1647265450512-339162927cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXVudGVkJTIwaG91c2V8ZW58MHx8fHwxNzYxMjAzNDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "haunted house"
+    },
+    {
+      "id": "horror-2",
+      "description": "A dark corridor with a monster lurking in the shadows.",
+      "imageUrl": "https://images.unsplash.com/photo-1761026379965-63f991b94c57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkYXJrJTIwbW9uc3RlcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark monster"
+    },
+    {
+      "id": "horror-3",
+      "description": "A terrifying alien in a dark spaceship corridor.",
+      "imageUrl": "https://images.unsplash.com/photo-1643531522806-2fb7c49aa509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGllbiUyMGhvcnJvcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alien horror"
+    },
+    {
+      "id": "horror-4",
+      "description": "A ghostly figure appearing in a dark room.",
+      "imageUrl": "https://images.unsplash.com/photo-1603387992345-4716a609b6c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnaG9zdCUyMGh1bnR8ZW58MHx8fHwxNzYxMjQ3NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ghost hunt"
     }
   ]
 }
