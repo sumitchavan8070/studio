@@ -172,6 +172,14 @@ export const games: Game[] = [
     price: 39.99,
     imageId: 'fighting-8',
   },
+   {
+    id: 'smash-bros-ultimate',
+    title: 'Smash Bros. Ultimate',
+    genre: 'Fighting',
+    description: 'Gaming icons clash in the ultimate brawl you can play anytime, anywhere!',
+    price: 59.99,
+    imageId: 'fighting-9',
+  },
   {
     id: 'velocity-x',
     title: 'Velocity X',
@@ -237,6 +245,14 @@ export const games: Game[] = [
     imageId: 'racing-8',
   },
   {
+    id: 'nfs-unbound',
+    title: 'Need for Speed Unbound',
+    genre: 'Racing',
+    description: 'Race against time, outsmart the cops, and take on weekly qualifiers to reach The Grand, Lakeshore’s ultimate street racing challenge.',
+    price: 69.99,
+    imageId: 'racing-9',
+  },
+  {
     id: 'warfront-ops',
     title: 'Warfront Ops',
     genre: 'Shooting',
@@ -299,6 +315,14 @@ export const games: Game[] = [
     description: 'The legendary Halo series returns with the most expansive Master Chief campaign yet and a ground-breaking free-to-play multiplayer experience.',
     price: 59.99,
     imageId: 'shooting-8',
+  },
+  {
+    id: 'overwatch-2',
+    title: 'Overwatch 2',
+    genre: 'Shooting',
+    description: 'A free-to-play, team-based action game set in an optimistic future, where every match is the ultimate 5v5 battlefield brawl.',
+    price: 0,
+    imageId: 'shooting-9',
   },
   {
     id: 'agent-zero',
@@ -373,6 +397,14 @@ export const games: Game[] = [
     imageId: 'mission-9',
   },
   {
+    id: 'marvels-spiderman-2',
+    title: 'Marvel\'s Spider-Man 2',
+    genre: 'Mission',
+    description: 'Spider-Men, Peter Parker and Miles Morales, return for an exciting new adventure in the critically acclaimed Marvel’s Spider-Man franchise.',
+    price: 69.99,
+    imageId: 'mission-10',
+  },
+  {
     id: 'dragon-quest',
     title: 'Dragon Quest XI',
     genre: 'RPG',
@@ -435,6 +467,14 @@ export const games: Game[] = [
     description: 'Gather your party, and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival, and the lure of absolute power.',
     price: 59.99,
     imageId: 'rpg-8',
+  },
+  {
+    id: 'diablo-iv',
+    title: 'Diablo IV',
+    genre: 'RPG',
+    description: 'The ultimate action RPG adventure, with endless evil to slaughter, countless abilities to master, nightmarish Dungeons, and legendary loot.',
+    price: 69.99,
+    imageId: 'rpg-9',
   },
   {
     id: 'civilization-vi',
@@ -501,6 +541,14 @@ export const games: Game[] = [
     imageId: 'strategy-8',
   },
   {
+    id: 'dune-spice-wars',
+    title: 'Dune: Spice Wars',
+    genre: 'Strategy',
+    description: 'A 4X real-time strategy game from the developers of the critically acclaimed Northgard. Set in Frank Herbert’s groundbreaking Dune universe.',
+    price: 34.99,
+    imageId: 'strategy-9',
+  },
+  {
     id: 'simcity-4',
     title: 'SimCity 4',
     genre: 'Simulation',
@@ -563,6 +611,14 @@ export const games: Game[] = [
     description: 'Become a one-man renovation crew. Buy, repair and remodel devastated houses.',
     price: 0,
     imageId: 'simulation-8',
+  },
+  {
+    id: 'powerwash-simulator',
+    title: 'PowerWash Simulator',
+    genre: 'Simulation',
+    description: 'Release the pressure with PowerWash Simulator! Wash away your worries with the soothing sounds of high-pressure water.',
+    price: 24.99,
+    imageId: 'simulation-9',
   },
   {
     id: 'fifa-23',
@@ -757,6 +813,14 @@ export const games: Game[] = [
     imageId: 'adventure-8',
   },
   {
+    id: 'the-last-of-us-part-1',
+    title: 'The Last of Us Part I',
+    genre: 'Adventure',
+    description: 'Experience the emotional storytelling and unforgettable characters in The Last of Us Part I, winner of over 200 Game of the Year awards.',
+    price: 69.99,
+    imageId: 'adventure-9',
+  },
+  {
     id: 'resident-evil-7',
     title: 'Resident Evil 7: Biohazard',
     genre: 'Horror',
@@ -820,6 +884,14 @@ export const games: Game[] = [
     price: 19.99,
     imageId: 'horror-8',
   },
+  {
+    id: 'alan-wake-2',
+    title: 'Alan Wake 2',
+    genre: 'Horror',
+    description: 'A string of ritualistic murders threatens Bright Falls, a small-town community surrounded by Pacific Northwest wilderness. Saga Anderson, an accomplished FBI agent, arrives to investigate the murders.',
+    price: 59.99,
+    imageId: 'horror-9',
+  }
 ];
 
     
