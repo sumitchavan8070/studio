@@ -11,6 +11,7 @@ import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
 
 export default function Home() {
   const [activeCategory, setActiveCategory] = React.useState('All');
+  const [searchTerm, setSearchTerm] = React.useState('');
 
   const fullGameData: Game[] = games.map((game) => {
     const imageData = PlaceHolderImages.find((img) => img.id === game.imageId);
@@ -21,6 +22,10 @@ export default function Home() {
     };
   });
 
+  const searchedGames = fullGameData.filter((game) =>
+    game.title.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
   return (
     <SidebarProvider>
       <AppSidebar
@@ -28,20 +33,20 @@ export default function Home() {
         setActiveCategory={setActiveCategory}
       />
       <SidebarInset>
-        <Header />
+        <Header searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
         <main className="p-4 md:p-6 lg:p-8">
           <div className="mb-6">
             <h1 className="font-headline text-3xl md:text-4xl font-bold text-primary">
-              {gameCategories.find((c) => c.id === activeCategory)?.name || activeCategory}
+              {searchTerm ? `Searching for "${searchTerm}"` : gameCategories.find((c) => c.id === activeCategory)?.name || activeCategory}
             </h1>
             <p className="text-muted-foreground mt-1">
-              {gameCategories.find((c) => c.id === activeCategory)?.description || ''}
+              {searchTerm ? `${searchedGames.length} games found.` : gameCategories.find((c) => c.id === activeCategory)?.description || ''}
             </p>
           </div>
-          {activeCategory === 'For You' ? (
-            <Recommendations allGames={fullGameData} />
+          {activeCategory === 'For You' && !searchTerm ? (
+            <Recommendations allGames={searchedGames} />
           ) : (
-            <GameGrid games={fullGameData} category={activeCategory} />
+            <GameGrid games={searchedGames} category={searchTerm ? 'All' : activeCategory} />
           )}
         </main>
       </SidebarInset>
