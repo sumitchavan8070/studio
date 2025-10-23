@@ -359,6 +359,14 @@ export const games: Game[] = [
     imageId: 'mission-8',
   },
   {
+    id: 'gta-v',
+    title: 'Grand Theft Auto V',
+    genre: 'Mission',
+    description: 'When a young street hustler, a retired bank robber and a terrifying psychopath find themselves entangled with some of the most frightening and deranged elements of the criminal underworld, the U.S. government and the entertainment industry, they must pull off a series of dangerous heists to survive in a ruthless city in which they can trust nobody, least of all each other.',
+    price: 29.99,
+    imageId: 'mission-9',
+  },
+  {
     id: 'dragon-quest',
     title: 'Dragon Quest XI',
     genre: 'RPG',
