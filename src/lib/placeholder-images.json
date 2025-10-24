@@ -495,7 +495,7 @@
     {
       "id": "adventure-3",
       "description": "A warrior fighting a dragon in a snowy landscape.",
-      "imageUrl": "https://images.unsplash.com/photo-1707042711207-2b38f5d93974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwYWR2ZW50dXJlfGVufDB8fHx8MTc2MTIxMTMwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1707042711207-2b38f5d93974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwYWR2ZW50dXJlfGVufDB8fHx8MTc2MTIxMTMwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "fantasy adventure"
     },
     {
@@ -519,19 +519,19 @@
     {
       "id": "adventure-7",
       "description": "A player standing on a colorful, alien planet looking at their spaceship.",
-      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGllbiUyMHBsYW5ldHxlbnwwfHx8fDE3NjEyNDgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGllbiUyMHBsYW5ldHxlbnwwfHx8fDE3NjEyNDgwMDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "space exploration"
     },
     {
       "id": "adventure-8",
       "description": "A group of pirates on a ship sailing on a vast ocean.",
-      "imageUrl": "https://images.unsplash.com/photo-1594709403882-9644d607f23c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaXJhdGUlMjBzaGlwfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594709403882-9644d607f23c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaXJhdGUlMjBzaGlwfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pirate adventure"
     },
     {
       "id": "adventure-9",
       "description": "A grizzled man and a young girl in a post-apocalyptic world.",
-      "imageUrl": "https://images.unsplash.com/photo-1673801825126-28a1a3571d88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3N0JTIwYXBvY2FseXB0aWN8ZW58MHx8fHwxNzYzOTk4MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1673801825126-28a1a3571d88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3N0JTIwYXBvY2FseXB0aWN8ZW58MHx8fHwxNzYzOTk4MjE4fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "post apocalyptic"
     },
     {
@@ -549,7 +549,7 @@
     {
       "id": "horror-3",
       "description": "A terrifying alien in a dark spaceship corridor.",
-      "imageUrl": "https://images.unsplash.com/photo-1643531522806-2fb7c49aa509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGllbiUyMGhvcnJvcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1643531522806-2fb7c49aa509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGllbiUyMGhvcnJvcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "alien horror"
     },
     {
@@ -561,25 +561,25 @@
     {
       "id": "horror-5",
       "description": "A view through a night-vision camera in a dark asylum.",
-      "imageUrl": "https://images.unsplash.com/photo-1579758410065-9856a42a58a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYXN5bHVtfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579758410065-9856a42a58a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYXN5bHVtfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "asylum horror"
     },
     {
       "id": "horror-6",
       "description": "A twisted, monstrous creature in a surreal, nightmarish landscape.",
-      "imageUrl": "https://images.unsplash.com/photo-1608889825123-dc144a42b157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWdodG1hcmUlMjBjcmVhdHVyZXxlbnwwfHx8fDE3NjEyNDgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1608889825123-dc144a42b157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWdodG1hcmUlMjBjcmVhdHVyZXxlbnwwfHx8fDE3NjEyNDgwMDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "nightmare creature"
     },
     {
       "id": "horror-7",
       "description": "An underwater research facility with a dark, eerie atmosphere.",
-      "imageUrl": "https://images.unsplash.com/photo-1580983218545-83344b79446f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bmRlcndhdGVyJTIwaG9ycm9yfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1580983218545-83344b79446f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bmRlcndhdGVyJTIwaG9ycm9yfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "underwater horror"
     },
     {
       "id": "horror-8",
       "description": "A group of survivors hiding from a killer in a dark forest.",
-      "imageUrl": "https://images.unsplash.com/photo-1573428929883-85f3427a134a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwZm9yZXN0fGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1573428929883-85f3427a134a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwZm9yZXN0fGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "survival horror"
     },
     {
