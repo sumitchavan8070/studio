@@ -28,12 +28,6 @@ export const gameCategories: GameCategory[] = [
     icon: Icons.Gamepad,
   },
   {
-    id: 'For You',
-    name: 'For You',
-    description: 'Games recommended just for you by our AI.',
-    icon: Icons.Sparkles,
-  },
-  {
     id: 'Downloads',
     name: 'Downloads',
     description: 'Games you have downloaded.',

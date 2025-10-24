@@ -6,7 +6,6 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import AppSidebar from '@/components/layout/app-sidebar';
 import Header from '@/components/layout/header';
 import GameGrid from '@/components/game-grid';
-import Recommendations from '@/components/recommendations';
 import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
 import Downloads from '@/components/downloads';
 import { useDownloads } from '@/hooks/use-downloads';
@@ -69,9 +68,7 @@ export default function Home() {
               {searchTerm ? `${searchedGames.length} games found.` : gameCategories.find((c) => c.id === activeCategory)?.description || ''}
             </p>
           </div>
-          {activeCategory === 'For You' && !searchTerm ? (
-            <Recommendations allGames={searchedGames} addDownload={addDownload} downloadedGameIds={downloadedGameIds} />
-          ) : activeCategory === 'Downloads' && !searchTerm ? (
+          {activeCategory === 'Downloads' && !searchTerm ? (
             <Downloads downloadedGames={downloadedGameDetails} />
           ) : (
             <GameGrid 
