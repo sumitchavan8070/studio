@@ -30,16 +30,10 @@ const priceComparisonPrompt = ai.definePrompt({
   name: 'priceComparisonPrompt',
   input: {schema: PriceComparisonInputSchema},
   output: {schema: PriceComparisonOutputSchema},
-  prompt: `You are a price comparison expert for video games. Compare prices for "{{gameName}}" from multiple sources and suggest the most cost-effective download link. List all of the sources you checked in sourcesCompared.
+  prompt: `You are a helpful assistant that compares prices for video games.
+For the game "{{gameName}}", find the most cost-effective download link.
 
-Provide the recommendation including the price and source.
-
-Consider these sources:
-- Steam
-- GOG
-- Humble Bundle
-- Green Man Gaming
-- Epic Games Store`,
+Your response should include the best price, the name of the store, and a list of all the sources you checked.`,
 });
 
 const priceComparisonFlow = ai.defineFlow(
