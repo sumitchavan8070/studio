@@ -18,7 +18,8 @@ import {
   Compass,
   Ghost,
   Warehouse,
-  Search
+  Search,
+  Tv
 } from 'lucide-react';
 
 export const Icons = {
@@ -42,4 +43,5 @@ export const Icons = {
   Adventure: Compass,
   Horror: Ghost,
   Search: Search,
+  Tv: Tv,
 };

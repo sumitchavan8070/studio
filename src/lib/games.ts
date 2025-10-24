@@ -5,7 +5,7 @@ import { Icons } from '@/components/icons';
 export type Game = {
   id: string;
   title: string;
-  genre: 'Fighting' | 'Racing' | 'Shooting' | 'Mission' | 'RPG' | 'Strategy' | 'Simulation' | 'Sports' | 'Puzzle' | 'Adventure' | 'Horror';
+  genre: 'Fighting' | 'Racing' | 'Shooting' | 'Mission' | 'RPG' | 'Strategy' | 'Simulation' | 'Sports' | 'Puzzle' | 'Adventure' | 'Horror' | 'Animation';
   description: string;
   price: number; // 0 for free
   imageId: string;
@@ -99,6 +99,12 @@ export const gameCategories: GameCategory[] = [
     description: 'Experience spine-chilling thrills and suspense.',
     icon: Icons.Horror,
   },
+  {
+    id: 'Animation',
+    name: 'Animation',
+    description: 'Immerse yourself in beautifully animated worlds and stories.',
+    icon: Icons.Tv,
+  },
 ];
 
 export const games: Game[] = [
@@ -161,7 +167,7 @@ export const games: Game[] = [
   {
     id: 'dragon-ball-fighterz',
     title: 'Dragon Ball FighterZ',
-    genre: 'Fighting',
+    genre: 'Animation',
     description: 'Experience epic fights, destructible stages, and famous scenes from the Dragon Ball anime.',
     price: 39.99,
     imageId: 'fighting-8',
@@ -433,7 +439,7 @@ export const games: Game[] = [
   {
     id: 'final-fantasy-vii-remake',
     title: 'Final Fantasy VII Remake',
-    genre: 'RPG',
+    genre: 'Animation',
     description: 'A spectacular re-imagining of one of the most visionary games ever, the first entry in this project will be set in the eclectic city of Midgar.',
     price: 59.99,
     imageId: 'rpg-5',
@@ -441,7 +447,7 @@ export const games: Game[] = [
   {
     id: 'persona-5-royal',
     title: 'Persona 5 Royal',
-    genre: 'RPG',
+    genre: 'Animation',
     description: 'Wear the mask of Joker and join the Phantom Thieves of Hearts. Break free from the chains of modern society and stage grand heists.',
     price: 49.99,
     imageId: 'rpg-6',
@@ -885,6 +891,38 @@ export const games: Game[] = [
     description: 'A string of ritualistic murders threatens Bright Falls, a small-town community surrounded by Pacific Northwest wilderness. Saga Anderson, an accomplished FBI agent, arrives to investigate the murders.',
     price: 59.99,
     imageId: 'horror-9',
+  },
+  {
+    id: 'genshin-impact',
+    title: 'Genshin Impact',
+    genre: 'Animation',
+    description: 'Step into a vast magical world of adventure and mystery. An open-world action RPG with a gorgeous anime art style.',
+    price: 0,
+    imageId: 'animation-1'
+  },
+  {
+    id: 'naruto-storm-4',
+    title: 'Naruto Shippuden: Ultimate Ninja Storm 4',
+    genre: 'Animation',
+    description: 'The latest exciting and colorful chapter in the acclaimed STORM series awaits you.',
+    price: 19.99,
+    imageId: 'animation-2'
+  },
+  {
+    id: 'tales-of-arise',
+    title: 'Tales of Arise',
+    genre: 'Animation',
+    description: 'Challenge the Fates That Bind You! For 300 years, Rena has ruled over Dahna, pillaging the planet of its resources and stripping people of their dignity and freedom.',
+    price: 39.99,
+    imageId: 'animation-3'
+  },
+  {
+    id: 'one-piece-odyssey',
+    title: 'One Piece Odyssey',
+    genre: 'Animation',
+    description: 'A brand-new RPG from the hugely popular manga and anime series, ONE PIECE, commemorating the 25th anniversary of the series!',
+    price: 59.99,
+    imageId: 'animation-4'
   }
 ];
 

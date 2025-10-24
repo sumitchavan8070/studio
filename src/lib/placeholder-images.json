@@ -195,7 +195,7 @@
     {
       "id": "mission-6",
       "description": "A Viking warrior with an axe looking over a fjord.",
-      "imageUrl": "https://images.unsplash.com/photo-1601042858882-74744434b931?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aWtpbmclMjB3YXJyaW9yfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601042858882-74744434b931?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aWtpbmclMjB3YXJyaW9yfGVufDB8fHx8MTc2MTI0ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "viking warrior"
     },
     {
@@ -453,7 +453,7 @@
     {
       "id": "puzzle-4",
       "description": "A shadowy figure in a dark, industrial environment.",
-      "imageUrl": "https://images.unsplash.com/photo-1589340786333-5399b1446fe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGFyayUyMHB1enpsZXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1589340786333-5399b1446fe0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGFyayUyMHB1enpsZXxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dark puzzle"
     },
     {
@@ -471,13 +471,13 @@
     {
       "id": "puzzle-7",
       "description": "A sepia-toned image of an old ghost ship.",
-      "imageUrl": "https://images.unsplash.com/photo-1594709403882-9644d607f23c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaG9zdCUyMHNoaXB8ZW58MHx8fHwxNzYxMjQ4MDAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594709403882-9644d607f23c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaG9zdCUyMHNoaXB8ZW58MHx8fHwxNzYxMjQ4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "ghost ship"
     },
     {
       "id": "puzzle-8",
       "description": "A neatly organized room with items being placed on shelves.",
-      "imageUrl": "https://images.unsplash.com/photo-1593085512500-5d55148d6f0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bnBhY2tpbmd8ZW58MHx8fHwxNzYxMjQ4MDAwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593085512500-5d55148d6f0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bnBhY2tpbmd8ZW58MHx8fHwxNzYxMjQ4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "organizing game"
     },
     {
@@ -549,7 +549,7 @@
     {
       "id": "horror-3",
       "description": "A terrifying alien in a dark spaceship corridor.",
-      "imageUrl": "https://images.unsplash.com/photo-1643531522806-2fb7c49aa509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGllbiUyMGhvcnJvcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1643531522806-2fb7c49aa509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGllbiUyMGhvcnJvcnxlbnwwfHx8fDE3NjEyNDc0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "alien horror"
     },
     {
@@ -587,6 +587,30 @@
       "description": "A detective looking at a chalk outline in a dark, rainy street.",
       "imageUrl": "https://images.unsplash.com/photo-1583308676239-287d35368482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZXRlY3RpdmUlMjBob3Jyb3J8ZW58MHx8fHwxNzYzOTk4MjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "detective horror"
+    },
+    {
+      "id": "animation-1",
+      "description": "A vibrant anime world with floating islands and magical creatures.",
+      "imageUrl": "https://images.unsplash.com/photo-1577789893959-16a70a83063f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMHdvcmxkfGVufDB8fHx8MTc2NDAxMjgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime world"
+    },
+    {
+      "id": "animation-2",
+      "description": "A team of ninjas with elemental powers preparing for battle.",
+      "imageUrl": "https://images.unsplash.com/photo-1628159349839-a9a3b6830588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMG5pbmphfGVufDB8fHx8MTc2NDAxMjk0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime ninja"
+    },
+    {
+      "id": "animation-3",
+      "description": "A hero with a glowing sword standing against a backdrop of two warring planets.",
+      "imageUrl": "https://images.unsplash.com/photo-1621841369799-236f0b4b24d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMGZhbnRhc3l8ZW58MHx8fHwxNzY0MDEzMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime fantasy"
+    },
+    {
+      "id": "animation-4",
+      "description": "A pirate crew on a fantastical ship sailing through a sea of clouds.",
+      "imageUrl": "https://images.unsplash.com/photo-1609804819280-452f1465225d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMHBpcmF0ZXxlbnwwfHx8fDE3NjQwMTMwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime pirate"
     }
   ]
 }
